@@ -719,7 +719,7 @@
               },
               "SEG_sqrt_ip_0_S00_AXI_reg": {
                 "address_block": "/sqrt_ip_0/S00_AXI/S00_AXI_reg",
-                "offset": "0x44A00000",
+                "offset": "0xC0000000",
                 "range": "64K",
                 "offset_base_param": "C_S00_AXI_BASEADDR",
                 "offset_high_param": "C_S00_AXI_HIGHADDR"

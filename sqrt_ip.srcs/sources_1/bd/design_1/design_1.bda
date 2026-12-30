@@ -244,8 +244,8 @@
             },
             "V6": {
                 "VT": "AC",
-                "BA": "0x44A00000",
-                "HA": "0x44A0FFFF",
+                "BA": "0xC0000000",
+                "HA": "0xC000FFFF",
                 "BP": "C_S00_AXI_BASEADDR",
                 "HP": "C_S00_AXI_HIGHADDR",
                 "MA": "Data",
